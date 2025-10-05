@@ -1,0 +1,29 @@
+<svg viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="purpleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B5CF6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#6366F1;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="300" height="400" fill="#FAFAF9"/>
+  
+  <!-- Icon centered -->
+  <g transform="translate(100, 80)">
+    <ellipse cx="50" cy="50" rx="30" ry="30" fill="#E7E5E4" opacity="0.9"/>
+    <ellipse cx="67" cy="46" rx="30" ry="30" fill="url(#purpleGrad)" opacity="0.85"/>
+    <ellipse cx="58" cy="64" rx="26" ry="26" fill="#8B5CF6" opacity="0.7"/>
+    <circle cx="71" cy="38" r="7" fill="#D4D4D8"/>
+  </g>
+  
+  <!-- Text below -->
+  <g transform="translate(0, 220)">
+    <text x="150" y="0" font-family="Arial, sans-serif" font-size="48" font-weight="700" fill="#8B5CF6" letter-spacing="-1" text-anchor="middle">
+      LIKHA
+    </text>
+    <text x="150" y="40" font-family="Arial, sans-serif" font-size="32" font-weight="300" fill="#78716C" letter-spacing="8" text-anchor="middle">
+      LAB
+    </text>
+  </g>
+</svg>
