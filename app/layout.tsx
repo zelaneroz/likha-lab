@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Analytics } from "@vercel/analytics/next"
 import { Geist, Geist_Mono, Google_Sans_Code, Cardo } from "next/font/google";
 import "./globals.css";
 
